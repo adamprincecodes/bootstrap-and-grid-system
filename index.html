@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <link href="style.css" rel="stylesheet" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary-subtle">
+      <div class="container">
+        <a class="navbar-brand" href="#"><strong>Bon Voyage</strong></a>
+
+        <button
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+        >
+          <span class="navbar-toggler-icon"></span>.
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#"><b>Home</b></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"><b>Destinations</b></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"><b>Tours</b></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"><b>Contact</b></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div class="position-relative text-white text-center p-1">
+      <img src="travel.png" class="img-fluid w-100" alt="travel-image" />
+      <div class="position-absolute top-50 start-50 translate-middle">
+        <h1>Explore The World With Us</h1>
+
+        <p>Best travel deals and unforgettable experiences</p>
+        <button class="btn btn-light">Book Now</button>
+      </div>
+    </div>
+    <div class="container mt-5">
+      <h2 class="text-center">DESTINATIONS</h2>
+      <row class="row" mt-4>
+        <div class="col-md-6">
+          <div class="card">
+            <img src="dubai.png" height="281px" />
+            <div class="card-body">
+              <h5 class="card-title">Dubai</h5>
+              <p class="card-text">
+                Experience futuristic skyscrapers, luxury lifestyle and desert
+                landscapes during your travel.
+              </p>
+              <p><a href="#">View Details</a></p>
+              <a href="#" class="btn btn-primary">Book Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card">
+            <img src="turks.jpg" height="281px" />
+            <div class="card-body">
+              <h5 class="card-title">Turks and Caicos</h5>
+              <p class="card-text">
+                Enjoy tropical Caribbean destination known for its crystal-clear
+                turquoise waters, white-sand beaches, luxury resorts, and
+                world-class snorkeling.
+              </p>
+              <p><a href="#">View Details</a></p>
+              <a href="#" class="btn btn-primary">Book Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 mt-4">
+          <div class="card">
+            <img src="travel.png" height="281px" />
+            <div class="card-body">
+              <h5 class="card-title">Los Angeles</h5>
+              <p class="card-text">
+                Experience modern Los Angeles, known for its iconic landmarks,
+                art, culture, and sunny atmosphere.
+              </p>
+              <p><a href="#">View Details</a></p>
+              <a href="#" class="btn btn-primary">Book Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 mt-4">
+          <div class="card">
+            <img src="mtkenya.jpg" height="281px" />
+            <div class="card-body">
+              <h5 class="card-title">Mt.Kenya, Kenya</h5>
+              <p class="card-text">
+                Experience the majestic Mt.Kenya, known for its stunning
+                landscapes, diverse wildlife, and rich cultural heritage.
+              </p>
+              <p><a href="#">View Details</a></p>
+              <a href="#" class="btn btn-primary">Book Now</a>
+            </div>
+          </div>
+        </div>
+      </row>
+      <form class="mt-5">
+        <h2 class="text-center">Contact Us</h2>
+        <div class="mb-3">
+          <label for="name" class="form-label">Name</label>
+          <input
+            type="text"
+            class="form-control"
+            id="name"
+            placeholder="Your Name"
+          />
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input
+            type="email"
+            class="form-control"
+            id="email"
+            placeholder="Your Email"
+          />
+        </div>
+        <div class="mb-3">
+          <label for="message" class="form-label"
+            >Destination of interest</label
+          >
+          <textarea
+            class="form-control"
+            id="destination"
+            placeholder="Destination of interest"
+          ></textarea>
+        </div>
+        <div class="mb-3">
+          <label for="message" class="form-label">Message</label>
+          <textarea
+            class="form-control"
+            id="message"
+            rows="4"
+            placeholder="Your Message"
+          ></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Submit</button>
+      </form>
+    </div>
+    <footer class="bg-dark text-white text-center p-3 mt-5">
+      <p>© 2026 Bon Voyage Agency | All Rights Reserved</p>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
